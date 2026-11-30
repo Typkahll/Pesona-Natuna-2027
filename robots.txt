@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://typkahll.github.io/Pesona-Natuna-2027/sitemap.xml

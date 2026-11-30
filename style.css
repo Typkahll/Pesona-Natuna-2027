@@ -1,0 +1,738 @@
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* =========================
+   BACKGROUND WEBSITE
+========================= */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: white;
+
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.35),
+        rgba(0, 0, 0, 0.35)
+    ), url("images/Backgroun Pesona Natuna 2027.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* =========================
+   LOGO DAN IDENTITAS
+========================= */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 40px;
+}
+
+.logo {
+    width: 65px;
+    height: auto;
+}
+
+.font-logo {
+    width: 160px;
+    height: auto;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+nav a[aria-current="page"] {
+    color: #FFD166;
+}
+
+nav {
+    padding: 10px 40px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #FFD166;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    padding: 100px 40px;
+}
+
+.hero-label {
+    color: #FFD166;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 56px;
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+.hero-description {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 600px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #FFD166;
+    color: #103B54;
+    border: 2px solid #FFD166;
+}
+
+.btn-primary:hover {
+    background-color: #FFFFFF;
+    border-color: #FFFFFF;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: white;
+    color: #103B54;
+}
+
+/* =========================
+   HAMBURGER MENU
+========================= */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN (HP)
+========================= */
+
+nav a:focus-visible,
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible,
+.menu-toggle:focus-visible {
+    outline: 2px solid #FFD166;
+    outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+
+    /* BACKGROUND */
+
+    body {
+        background-attachment: scroll;
+    }
+
+    /* LOGO DAN IDENTITAS */
+
+    .brand {
+        padding: 20px;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 50px;
+    }
+
+    .font-logo {
+        width: 130px;
+    }
+
+    /* HAMBURGER MENU */
+
+    .menu-toggle {
+        display: block;
+    }
+
+    /* NAVIGATION BAR */
+
+    nav {
+        padding: 10px 20px;
+    }
+
+    #nav-menu {
+        display: none;
+        background-color: rgba(0, 0, 0, 0.75);
+    }
+
+    #nav-menu.active {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        display: block;
+        font-size: 14px;
+    }
+
+    /* HERO SECTION */
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-label {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    /* HERO BUTTONS */
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        font-size: 14px;
+        padding: 12px 20px;
+    }
+}
+
+/* =========================
+   INNER PAGE
+========================= */
+
+.inner-page {
+    background: #F5F7FA;
+    color: #103B54;
+}
+
+.inner-page .brand {
+    background-color: #103B54;
+}
+
+.inner-page nav {
+    background-color: #103B54;
+}
+
+.page-content {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.page-content h1 {
+    font-size: 40px;
+    margin-top: 0;
+}
+
+.page-content h2 {
+    font-size: 26px;
+    margin-top: 30px;
+}
+
+.page-content p,
+.page-content li {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE INNER PAGE */
+
+@media (max-width: 768px) {
+
+    .page-content {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .page-content h1 {
+        font-size: 28px;
+    }
+
+    .page-content h2 {
+        font-size: 22px;
+    }
+}
+
+/* =========================
+   PROGRAM KERJA
+========================= */
+
+.program-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* KARTU PROGRAM KERJA */
+
+.program-card {
+    background-color: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.program-card:hover {
+    transform: translateY(-5px);
+}
+
+/* GAMBAR PROGRAM KERJA */
+
+.program-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* INFORMASI PROGRAM KERJA */
+
+.program-info {
+    padding: 20px;
+}
+
+.program-category {
+    color: #168AAD;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.program-info h2 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.program-info p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #64748B;
+}
+
+/* STATUS PROGRAM KERJA */
+
+.program-status {
+    display: inline-block;
+    background-color: #FFF3CD;
+    color: #856404;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 1024px) {
+
+    .program-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 768px) {
+
+    .program-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .program-card img {
+        height: 180px;
+    }
+
+    .program-info h2 {
+        font-size: 20px;
+    }
+}
+/* =========================
+   COMING SOON
+========================= */
+
+.coming-soon {
+    text-align: center;
+    padding: 80px 25px;
+}
+
+.coming-soon-label {
+    color: #168AAD;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.coming-soon h1 {
+    margin: 20px 0;
+}
+
+.coming-soon p {
+    color: #64748B;
+}
+
+/* =========================
+   POTENSI DAERAH
+========================= */
+
+.potensi-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* KARTU POTENSI */
+
+.potensi-card {
+    background-color: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.potensi-card:hover {
+    transform: translateY(-5px);
+}
+
+/* FOTO POTENSI DAERAH */
+
+.potensi-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+/* INFORMASI POTENSI */
+
+.potensi-info {
+    padding: 25px;
+}
+
+.potensi-category {
+    color: #168AAD;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.potensi-info h2 {
+    font-size: 24px;
+    margin: 12px 0;
+}
+
+.potensi-info p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #64748B;
+}
+
+/* RESPONSIVE POTENSI DAERAH */
+
+@media (max-width: 768px) {
+
+    .potensi-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .potensi-card img {
+        height: 200px;
+    }
+
+    .potensi-info {
+        padding: 20px;
+    }
+
+    .potensi-info h2 {
+        font-size: 20px;
+    }
+
+}
+/* =========================
+   HALAMAN KONTAK
+========================= */
+
+.contact-heading {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.contact-label {
+    color: #168AAD;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.contact-heading h1 {
+    margin: 15px 0;
+    font-size: 40px;
+}
+
+.contact-heading p {
+    color: #64748B;
+}
+
+/* =========================
+   CONTACT GRID
+========================= */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* KARTU KONTAK */
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    padding: 30px 20px;
+    background-color: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+}
+
+/* IKON KONTAK */
+
+.contact-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 65px;
+    height: 65px;
+
+    background-color: #E8F4F7;
+    color: #168AAD;
+    border-radius: 50%;
+
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* ISI KARTU */
+
+.contact-card h2 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.contact-card p {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* TOMBOL */
+
+.contact-button {
+    display: inline-block;
+    margin-top: auto;
+    padding: 12px 20px;
+
+    background-color: #103B54;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #168AAD;
+}
+
+.contact-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* =========================
+   PARTNERSHIP SECTION
+========================= */
+
+.partnership-section {
+    margin-top: 40px;
+    padding: 40px;
+
+    background-color: #103B54;
+    color: white;
+    border-radius: 12px;
+}
+
+.partnership-label {
+    color: #FFD166;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.partnership-section h2 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.partnership-section p {
+    max-width: 750px;
+    line-height: 1.8;
+}
+
+.partnership-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 15px 25px;
+
+    background-color: #FFD166;
+    color: #103B54;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.partnership-button:hover {
+    background-color: white;
+}
+
+.partnership-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* =========================
+   RESPONSIVE KONTAK
+========================= */
+
+@media (max-width: 768px) {
+
+    .contact-heading h1 {
+        font-size: 30px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-card {
+        padding: 25px 20px;
+    }
+
+    .partnership-section {
+        padding: 25px;
+    }
+
+    .partnership-section h2 {
+        font-size: 24px;
+    }
+}
